@@ -3,11 +3,12 @@
 
 
 # Layout
-![image](https://user-images.githubusercontent.com/10446161/193886884-6d4dcd44-861b-477d-974a-dd10f7e50e5d.png)
+![image](https://user-images.githubusercontent.com/10446161/193888061-9d4d95e0-8393-4d40-8cd6-dee6d6e38e46.png)
+
 
 ---
 
-![image](https://user-images.githubusercontent.com/10446161/193887238-ad892a82-0d22-4ff6-a77b-6cfb6faa5632.png)
+![image](https://user-images.githubusercontent.com/10446161/193888529-2c721569-318f-4435-8ac7-e9c8674ba466.png)
 
 # Figma
 https://www.figma.com/file/HFgxwMSU9IOiitAjBCSZyL/Find-a-Coach?node-id=0%3A1
